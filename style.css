@@ -538,6 +538,18 @@ h3 {
   color: var(--color-text);
 }
 
+a.paper-link {
+  color: inherit;
+  text-decoration-line: none;
+}
+
+a.paper-link:hover,
+a.paper-link:focus-visible {
+  color: var(--color-accent-hover);
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+}
+
 .inline-note {
   color: var(--color-accent-hover);
   font-weight: 700;
@@ -680,54 +692,39 @@ em {
   background: var(--color-accent);
 }
 
-.service-groups {
+
+
+.service-list {
+  color: var(--color-text-secondary);
+  line-height: 1.45;
+}
+.service-list ul, .service-list p {
   margin: 0;
   padding: 0;
   list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
+  max-width: none;
 }
-
-.service-groups > li {
-  padding-top: var(--space-3);
+.service-list .service-block:not(:first-child) {
+  margin-top: .85rem;
+  padding-top: .85rem;
   border-top: 1px solid var(--color-border);
 }
-
-.service-groups > li:first-child {
-  padding-top: 0;
-  border-top: 0;
+#ser h3 {
+  margin: 0 0 .45rem;
+  color: var(--color-accent-hover);
+  font: 700 .84rem/1.4 var(--font-sans);
+  letter-spacing: .045em;
+  text-transform: uppercase;
 }
-
-.service-category {
-  margin: 0 0 var(--space-2);
-  color: var(--color-text);
-  font-size: 1.02rem;
-  font-weight: 800;
+.service-list li { padding: .1rem 0; font-variant-numeric: tabular-nums; }
+.service-list strong { color: var(--color-text); }
+.service-list strong::after {
+  content: "·";
+  margin: 0 .35rem 0 .55rem;
+  color: var(--color-muted);
 }
-
-.detail-list.nested {
-  margin-left: var(--space-4);
-}
-
-.detail-list.nested li::before {
-  background: var(--color-muted);
-}
-
-#ser h2 {
-  border-left-color: var(--color-muted);
-}
-
-#ser a {
-  color: inherit;
-  text-decoration-color: var(--color-muted);
-}
-
-#ser a:hover {
-  color: var(--color-text);
-  text-decoration-color: var(--color-text);
-}
-
+#ser a { color: inherit; text-decoration: none; }
+#ser a:is(:hover,:focus-visible) { color: var(--color-accent-hover); text-decoration: underline; }
 .sponsors {
   margin-top: var(--space-4);
   border-top: 1px solid var(--color-border);
